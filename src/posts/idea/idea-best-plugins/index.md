@@ -188,7 +188,7 @@ With Codota, you can also look up relevant examples of some class or method in p
 ## [Nyan cat progress bar](https://plugins.jetbrains.com/plugin/8575-nyan-progress-bar)
 
 Want to make waiting when idea is loading or building indices more fun? You can replace IDEA progress bars with a
-[Nyan cat](https://www.youtube.com/watch?v=QH2-TGUlwu4) version.
+[Nyan cat](https://en.wikipedia.org/wiki/Nyan_Cat) version.
 
 ![Nyan cat progress bar](./nyan-cat.png)
 

@@ -106,13 +106,13 @@ more details about criticism of this feature in
 
 ### JDK Deprecation
 
-The convention for JDK is that once a JDK API is marked as `forRemoval=true` in a certain Java version,
-[it will be removed](https://www.youtube.com/watch?v=T_O9merCgKw&feature=youtu.be&list=PLPIzp-E1msrYicmovyeuOABO4HxVPlhEA#t=17m05s)
-in the directly following major Java release. That means - when something is marked as `forRemoval=true` in Java 9, it
-is supposed to be completely removed in Java 10. Keep that in mind when using API marked for removal.
+When a JDK API is marked as `forRemoval=true`, it is
+[planned for removal in some future release](https://openjdk.org/jeps/277). There is no fixed deadline - the API can
+disappear as soon as the next major Java release, or it can stay around for several more. Keep that in mind when using
+API marked for removal.
 
-Note that this convention applies only to JDK itself and third-party libraries are free to choose any convention they
-see fit.
+Note that this applies only to JDK itself and third-party libraries are free to choose any deprecation policy they see
+fit.
 
 ### Suppressing warnings
 
