@@ -154,7 +154,7 @@ or navigation. Here is an example of a simple configuration for my site:
 ```
 
 If you're looking for a more complex example, you can check
-[configuration of GatsbyJs](https://github.com/algolia/docsearch-configs/blob/master/configs/gatsbyjs.json).
+[configuration of GatsbyJs](https://web.archive.org/web/20221208133558/https://github.com/algolia/docsearch-configs/blob/master/configs/gatsbyjs.json).
 
 ## Algolia Search
 
